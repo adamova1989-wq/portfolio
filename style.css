@@ -1,0 +1,51 @@
+/* Цвета из Style Guide:
+   #5E3BEE фиолетовый (акцент, кнопки)
+   #282938 тёмный (текст)
+   #F5FCFF светлый фон */
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  color: #282938;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+  padding: 0 135px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.logo img {
+  display: block;
+}
+
+.nav-list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #282938;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: #5e3bee;
+}
+
+.button-outline {
+  padding: 14px 20px;
+  border: 1px solid #5e3bee;
+  border-radius: 4px;
+  color: #5e3bee;
+  font-size: 16px;
+  text-decoration: none;
+}
