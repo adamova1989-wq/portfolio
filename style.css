@@ -49,3 +49,125 @@ body {
   font-size: 16px;
   text-decoration: none;
 }
+
+/* ===== Hero ===== */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 106px;
+  padding: 85px 135px;
+  background-color: #f5fcff;
+}
+
+.hero-text {
+  max-width: 560px;
+}
+
+.hero-label {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hero-title {
+  margin: 0 0 24px;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.accent {
+  color: #5e3bee;
+}
+
+.hero-description {
+  margin: 0 0 40px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  background-color: #5e3bee;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.hero-image img {
+  display: block;
+  max-width: 100%;
+  border-radius: 40px;
+  filter: drop-shadow(0 20px 30px rgba(40, 41, 56, 0.15));
+}
+
+/* ===== Отзывы ===== */
+
+.testimonials {
+  padding: 85px 135px;
+}
+
+.section-label {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.section-title {
+  margin: 0 0 60px;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.testimonials-list {
+  display: flex;
+  gap: 32px;
+}
+
+.testimonial-card {
+  flex: 1;
+  padding: 32px;
+  background-color: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(40, 41, 56, 0.08);
+}
+
+.stars {
+  margin: 0 0 20px;
+  color: #006b6a;
+  font-size: 22px;
+  letter-spacing: 4px;
+}
+
+.testimonial-text {
+  margin: 0 0 32px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.author-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.author-company {
+  margin: 0;
+  color: #6b6b7b;
+}
